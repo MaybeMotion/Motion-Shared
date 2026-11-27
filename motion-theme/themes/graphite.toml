@@ -1,0 +1,23 @@
+# Graphite - quiet neutral greys, a steel-blue accent, nothing shouting.
+name = "Graphite"
+mode = "dark"
+
+[colors]
+background           = "#18191B"
+surface              = "#26282B"
+text                 = "#ECEDEE"
+text_muted           = "#A0A3A8"
+text_faint           = "#6B6E73"
+accent               = "#8FA8C8"
+on_accent            = "#101418"
+selection            = "#FFFFFF14"
+selection_text       = "#FFFFFF"
+selection_text_muted = "#B3B6BB"
+border               = "#FFFFFF12"
+danger               = "#F2727D"
+success              = "#6FCF97"
+
+[style]
+corner_radius = 12
+glass_opacity = 0.70
+shadow        = 0.5

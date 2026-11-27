@@ -1,0 +1,23 @@
+# Ocean - bold: deep sea blue, the selected row glows teal. Made for the wave.
+name = "Ocean"
+mode = "dark"
+
+[colors]
+background           = "#0A1A24"
+surface              = "#12303F"
+text                 = "#E6F6FA"
+text_muted           = "#8FB5C2"
+text_faint           = "#5B8090"
+accent               = "#22C3C9"
+on_accent            = "#03191C"
+selection            = "#19A7AD"
+selection_text       = "#FFFFFF"
+selection_text_muted = "#D2F4F5"
+border               = "#22C3C933"
+danger               = "#FF6B7A"
+success              = "#4ADE9B"
+
+[style]
+corner_radius = 16
+glass_opacity = 0.80
+shadow        = 0.6

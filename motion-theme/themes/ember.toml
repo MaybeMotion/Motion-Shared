@@ -1,0 +1,23 @@
+# Ember - bold accent theme: warm dark background, the selected row glows orange.
+name = "Ember"
+mode = "dark"
+
+[colors]
+background           = "#1A0E0B"
+surface              = "#2E1913"
+text                 = "#FFF1E9"
+text_muted           = "#C9A594"
+text_faint           = "#8D6B5D"
+accent               = "#FF6B35"
+on_accent            = "#FFFFFF"
+selection            = "#FF6B35"
+selection_text       = "#FFFFFF"
+selection_text_muted = "#FFE0D2"
+border               = "#FF6B3533"
+danger               = "#FF4D5E"
+success              = "#5DD39E"
+
+[style]
+corner_radius = 16
+glass_opacity = 0.82
+shadow        = 0.6

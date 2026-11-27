@@ -1,0 +1,9 @@
+[package]
+name = "motion-theme"
+version = "0.1.0"
+edition = "2021"
+description = "Shared colour themes for the Motion apps (MotionLaunch, MotionMusic, MotionStream)"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+toml = "1"

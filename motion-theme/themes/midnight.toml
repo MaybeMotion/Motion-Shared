@@ -1,0 +1,23 @@
+# Midnight - the default dark theme.
+name = "Midnight"
+mode = "dark"
+
+[colors]
+background           = "#15151B"
+surface              = "#25252F"
+text                 = "#EEEEF4"
+text_muted           = "#9A9AAB"
+text_faint           = "#686878"
+accent               = "#7C5CFF"
+on_accent            = "#FFFFFF"
+selection            = "#FFFFFF17"
+selection_text       = "#FFFFFF"
+selection_text_muted = "#A9A9BA"
+border               = "#FFFFFF14"
+danger               = "#FF5C6C"
+success              = "#3DD68C"
+
+[style]
+corner_radius = 14
+glass_opacity = 0.72
+shadow        = 0.55

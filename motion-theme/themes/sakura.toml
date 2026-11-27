@@ -1,0 +1,23 @@
+# Sakura - soft light theme in blossom pink.
+name = "Sakura"
+mode = "light"
+
+[colors]
+background           = "#FFF6F8"
+surface              = "#F7E3E8"
+text                 = "#2B1A20"
+text_muted           = "#7A5A65"
+text_faint           = "#B3949E"
+accent               = "#E0567A"
+on_accent            = "#FFFFFF"
+selection            = "#E0567A1F"
+selection_text       = "#2B1A20"
+selection_text_muted = "#6E4F5A"
+border               = "#E0567A26"
+danger               = "#C62F45"
+success              = "#2E9E63"
+
+[style]
+corner_radius = 18
+glass_opacity = 0.80
+shadow        = 0.3

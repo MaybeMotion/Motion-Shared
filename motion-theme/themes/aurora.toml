@@ -1,0 +1,23 @@
+# Aurora - night sky navy with a northern-lights green accent.
+name = "Aurora"
+mode = "dark"
+
+[colors]
+background           = "#0E1226"
+surface              = "#1C2342"
+text                 = "#EEF1FF"
+text_muted           = "#9CA3C9"
+text_faint           = "#646C96"
+accent               = "#3DE8B0"
+on_accent            = "#062018"
+selection            = "#3DE8B01F"
+selection_text       = "#FFFFFF"
+selection_text_muted = "#B4BCE0"
+border               = "#FFFFFF14"
+danger               = "#FF6B8B"
+success              = "#3DE8B0"
+
+[style]
+corner_radius = 14
+glass_opacity = 0.74
+shadow        = 0.55

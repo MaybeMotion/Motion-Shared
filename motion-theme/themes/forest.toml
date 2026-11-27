@@ -1,0 +1,23 @@
+# Forest - calm dark moss green with a fresh leaf accent.
+name = "Forest"
+mode = "dark"
+
+[colors]
+background           = "#111A15"
+surface              = "#1E2C23"
+text                 = "#EAF3EC"
+text_muted           = "#9DB3A3"
+text_faint           = "#66806D"
+accent               = "#7DD87D"
+on_accent            = "#0B1E0E"
+selection            = "#7DD87D1C"
+selection_text       = "#FFFFFF"
+selection_text_muted = "#B5CCBB"
+border               = "#FFFFFF12"
+danger               = "#FF6F61"
+success              = "#7DD87D"
+
+[style]
+corner_radius = 14
+glass_opacity = 0.76
+shadow        = 0.55

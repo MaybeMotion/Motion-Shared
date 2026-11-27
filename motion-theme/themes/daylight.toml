@@ -1,0 +1,23 @@
+# Daylight - a clean light theme.
+name = "Daylight"
+mode = "light"
+
+[colors]
+background           = "#F8F8FB"
+surface              = "#E9E9F0"
+text                 = "#17171D"
+text_muted           = "#5F5F70"
+text_faint           = "#9C9CAB"
+accent               = "#5B45F5"
+on_accent            = "#FFFFFF"
+selection            = "#5B45F51C"
+selection_text       = "#17171D"
+selection_text_muted = "#55556A"
+border               = "#0000001A"
+danger               = "#D92D3F"
+success              = "#14A05A"
+
+[style]
+corner_radius = 14
+glass_opacity = 0.78
+shadow        = 0.35

@@ -1,0 +1,23 @@
+# Sunset - bold: dusky plum background, the selected row glows coral pink.
+name = "Sunset"
+mode = "dark"
+
+[colors]
+background           = "#1C1022"
+surface              = "#33203B"
+text                 = "#FFEFF4"
+text_muted           = "#C9A3B8"
+text_faint           = "#8B6A80"
+accent               = "#FF7A85"
+on_accent            = "#2A0A12"
+selection            = "#F2617A"
+selection_text       = "#FFFFFF"
+selection_text_muted = "#FFE1E6"
+border               = "#FF7A8533"
+danger               = "#FFB020"
+success              = "#7BE0A6"
+
+[style]
+corner_radius = 18
+glass_opacity = 0.82
+shadow        = 0.6
