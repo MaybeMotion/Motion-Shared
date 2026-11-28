@@ -8,6 +8,8 @@
 //! This crate has no UI dependency: colours are plain RGBA. Each app converts
 //! them to its own toolkit's colour type.
 
+pub mod suite;
+
 use std::path::PathBuf;
 use std::str::FromStr;
 
