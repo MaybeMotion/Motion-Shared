@@ -175,10 +175,24 @@ pub fn builtin_themes() -> Vec<Theme> {
         .collect()
 }
 
-/// `%APPDATA%\Motion\themes` — shared by all Motion apps.
+/// Folder shared by all Motion apps: `%APPDATA%\Motion` on Windows,
+/// `~/Library/Application Support/Motion` on macOS, `$XDG_CONFIG_HOME/Motion`
+/// (or `~/.config/Motion`) elsewhere.
+pub fn motion_dir() -> PathBuf {
+    let env = |k| std::env::var_os(k).filter(|v| !v.is_empty()).map(PathBuf::from);
+    let base = if cfg!(windows) {
+        env("APPDATA")
+    } else if cfg!(target_os = "macos") {
+        env("HOME").map(|h| h.join("Library").join("Application Support"))
+    } else {
+        env("XDG_CONFIG_HOME").or_else(|| env("HOME").map(|h| h.join(".config")))
+    };
+    base.unwrap_or_else(|| PathBuf::from(".")).join("Motion")
+}
+
+/// `<motion_dir>/themes` (see [`motion_dir`]) — shared by all Motion apps.
 pub fn themes_dir() -> PathBuf {
-    let base = std::env::var_os("APPDATA").map(PathBuf::from).unwrap_or_else(|| PathBuf::from("."));
-    base.join("Motion").join("themes")
+    motion_dir().join("themes")
 }
 
 /// Built-in themes plus any valid user themes. Returns the themes and a list

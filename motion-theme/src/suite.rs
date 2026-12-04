@@ -32,8 +32,7 @@ pub struct Suite {
 }
 
 pub fn path() -> PathBuf {
-    let base = std::env::var_os("APPDATA").map(PathBuf::from).unwrap_or_else(|| PathBuf::from("."));
-    base.join("Motion").join("suite.toml")
+    crate::motion_dir().join("suite.toml")
 }
 
 /// The shared settings, or None if no app has written them yet.
